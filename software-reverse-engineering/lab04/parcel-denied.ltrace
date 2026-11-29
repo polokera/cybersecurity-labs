@@ -1,0 +1,7 @@
+strlen("PCL-123A")                      = 8
+strncmp("PCL-123A", "PCL-", 4)          = 0
+__ctype_b_loc()                         = 0x7f202e0b46d0
+__ctype_b_loc()                         = 0x7f202e0b46d0
+__ctype_b_loc()                         = 0x7f202e0b46d0
+puts("parcel denied")                   = 14
++++ exited (status 1) +++

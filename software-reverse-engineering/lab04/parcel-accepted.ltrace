@@ -1,0 +1,7 @@
+strlen("PCL-123G")                      = 8
+strncmp("PCL-123G", "PCL-", 4)          = 0
+__ctype_b_loc()                         = 0x7f44b8db16d0
+__ctype_b_loc()                         = 0x7f44b8db16d0
+__ctype_b_loc()                         = 0x7f44b8db16d0
+puts("parcel accepted")                 = 16
++++ exited (status 0) +++
