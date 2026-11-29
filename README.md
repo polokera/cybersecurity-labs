@@ -50,11 +50,11 @@ cybersecurity-labs/
 ├── README.md
 ├── nsec/
 │   ├── ipsec-site-to-site-vpn/
-│   ├── vlan-segmentation/
+│   ├── wlan-hardening/
 │   └── ...
 └── sren/
-    ├── compiler-optimization/
-    ├── static-analysis/
+    ├── lab03/
+    ├── lab04/
     └── ...
 ```
 
