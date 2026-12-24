@@ -24,9 +24,9 @@
 ## Phase 1: Detect & Analyse (Before Changes)
 
 ### 1.1 File Preservation & Setup
-- [x ] Opened lecturer-prepared disposable copy of Lab 3 three-zone topology (did **not** overwrite original).
-- [x ] If no faulty file was supplied, reproduced the fault by placing a broad outside-to-inside permit above the intended deny and saved as the incident copy.
-- [x ] Saved a working copy under a new filename before running changes.
+- [x] Opened lecturer-prepared disposable copy of Lab 3 three-zone topology (did **not** overwrite original).
+- [x] If no faulty file was supplied, reproduced the fault by placing a broad outside-to-inside permit above the intended deny and saved as the incident copy.
+- [x] Saved a working copy under a new filename before running changes.
 
 ### 1.2 Symptom Reproduction
 - **Source IP (Outside):** 203.0.113.10
@@ -81,8 +81,8 @@
 - **Validation:** Tested outside-to-DMZ:80 (passed) and outside-to-inside by ping (failed).
 
 ### 3.2 Checkpoint Confirmation
-- [x ] Saved recovered topology as `NSEC-PT06-incident-response-working.pkt`.
-- [x ] Retained unchanged initial incident copy.
-- [x ] Retained this incident record separately/in repo.
+- [x] Saved recovered topology as `NSEC-PT06-incident-response-working.pkt`.
+- [x] Retained unchanged initial incident copy.
+- [x] Retained this incident record separately/in repo.
 
 ---
