@@ -7,9 +7,9 @@
 A small campus access network still accepts unencrypted remote administration. This lab establishes a defensible management baseline before other security controls are added.
 
 ## Objectives
-- [ ] Relate confidentiality, integrity, and availability (CIA triad) to network-device administration.
-- [ ] Configure encrypted SSH management with local authentication.
-- [ ] Verify that insecure Telnet access is rejected.
+- [x] Relate confidentiality, integrity, and availability (CIA triad) to network-device administration.
+- [x] Configure encrypted SSH management with local authentication.
+- [x] Verify that insecure Telnet access is rejected.
 
 ## Network Topology
 `Admin-PC (192.168.10.10/24)` — `S1` — `R1 G0/0 (192.168.10.1/24)`
