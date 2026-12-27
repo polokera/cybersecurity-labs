@@ -2,7 +2,6 @@
 
 - **Platform:** Cisco Packet Tracer
 - **Saved Topology:** `NSEC-PT03-filtered-dmz.pkt`
-- **Status:** In Progress
 
 ## Scenario & Objective
 Expose `Web-Server` (HTTP/TCP 80) to `External-PC` while blocking direct access from `External-PC` to `Staff-PC`, then document egress and stateful improvements.
