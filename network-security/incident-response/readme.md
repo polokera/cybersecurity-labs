@@ -55,6 +55,7 @@
 - **Suspected Fault Category:** Rule order (broad permit above the intended deny)
 - **Hypothesis:** Sequence 5 permits 203.0.113.0/24 to 10.20.10.0/24 before sequence 20 can deny it. Interestingly the rule that was added as 5 but it was renumbered to 10 and the rest were pushed.
 
+![broken acl](./evidence/acl_before_fixing.png)
 ### 2.2 Smallest Justified Change
 - **Logs / Counters / Unrelated Config Preserved:** Yes (did not `clear counters`, erase logs, or alter unrelated DMZ/inside config).
 - **Commands Applied:**
