@@ -31,8 +31,8 @@
   - Stack Canary: `absent`
   - RELRO: ` absent`
 - **Imported / parsing functions (`readelf` / `objdump` / Ghidra or Cutter):** `fopen`,`fread`,`printf`,`checksec` also showed `FORTIFY: No`,0/3 fotifiable)
-![checksec output](./evidence/checksec.png)
-- **Indicators vs. vulnerability proof:**b Indicaators of weak spots not proof of a bug.
+![checksec output](./evidence/checksec_before.png)
+- **Indicators vs. vulnerability proof:** Indicaators of weak spots not proof of a bug.
 
 ## 3. Step 2 — Bounded Crash & Root Cause (GDB)
 
