@@ -40,7 +40,7 @@
 - **Oversized run signal:** `SIGSEGV` (segmentaton fault)
 - **Faulting function & PC:** `fclose` at `fclose+4`
 - **Backtrace (`bt`) summary:** Frame `#0` is `fclose`. `#1` is `import_file`, and frames `#2-24` are overwritten by 0x41 hich is ASCII for `A`.
-![gdb output oversized file](./evidence/fclose_gdb)
+![gdb output oversized file](./evidence/fclose_gdb.png)
 - **Registers & disassembly notes:** `RAX` and `RDI` both hold `0x4141414141414141`
 - **Root cause (unsafe op / missing bound):** The contents of the file `supplied-oversized.txt` are too big for the program. The extra characters overwrote other memory addresses which let to a sigsev fault.
 ![registers](./evidence/registers_before.png)
@@ -53,5 +53,5 @@
   - Benign input: Pass (`supplied-benign.txt`, `imported 15 bytes; record begins with 0x53`)
   - Oversized input: Controlled reject (`supplied-oversized.txt`, `error: input exceeds maximum record size (32 bytes)`)
  ![fixed file check](./evidence/program_verification_after.png)
-![truncated file check](./evidence/trunacted_test.png)
+![truncated file check](./evidence/truncated_test.png)
 - **Fixed source & binary SHA-256 hashes:** `import-audit-fixed.c`: `ba68be89dc965d3c0ef1b3105d4fa9f3be1c261c96f802a9d14b5df1a59ae0e6` | `import-audit-fixed`: `bf9690e4d1b8b6d30d29631d5812c069289dc190ae944787eab917441360cc63`
