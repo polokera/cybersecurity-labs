@@ -63,9 +63,6 @@ A small campus access network still accepts unencrypted remote administration. T
 - [x] Tested SSH connection from `Admin-PC` as `netadmin`.
 - [x] Attempted Telnet connection from `Admin-PC` and confirmed rejection.
 
-**Verification (`show running-config | section line vty` on R1):**
-[Paste your output here]
-
 **SSH Login Test (Allowed):**
 ![successful ssh](./evidence/ssh_successful.png)
 
