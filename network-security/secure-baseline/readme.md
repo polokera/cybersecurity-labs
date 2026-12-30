@@ -47,7 +47,7 @@ A small campus access network still accepts unencrypted remote administration. T
 - [x] Enforced SSH version 2.
 
 **Verification (`show ip ssh` on R1):**
-[output of show ip ssh](./evidence/show_ip_ssh_initial.png)
+![output of show ip ssh](./evidence/show_ip_ssh_initial.png)
 
 
 **Observations:**
