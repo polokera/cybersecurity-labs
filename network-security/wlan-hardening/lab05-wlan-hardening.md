@@ -6,8 +6,7 @@
 - **Platform:** Cisco Packet Tracer
 - **Lab type:** Wireless network security
 - **File:** NSEC-PT05-wireless-hardening.pkt
-- **Status:** In progress
-
+- **Network Security Engineer:** CSS002923 Jabulani Polokera
 ## Objectives
 
 - Replace open wireless access with WPA2-AES.

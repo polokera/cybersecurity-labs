@@ -1,8 +1,9 @@
 # SREN-LAB07 — Protection Review & Licence Check Evaluation
 
+- **Analyst:**  Jabulani Polokera CSS002923
 - **Scope & Authorisation:** Lecturer-owned `licence-lab` toy binary only (offline VM; no third-party or commercial targets).
 - **Date:** 2026-12-29
-- **Analyst:**  Jabulani Polokera CSS002923
+
 
 ## 1. Artefact Integrity & Baseline
 | Artefact | Expected SHA-256 | Observed SHA-256 | Match (Yes/No) |

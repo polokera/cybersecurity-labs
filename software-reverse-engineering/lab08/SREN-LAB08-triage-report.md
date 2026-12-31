@@ -1,5 +1,7 @@
 # SREN-LAB08 — Triage an Inert Suspicious-Program Case
 
+**Analyst:**  Jabulani Polokera CSS002923
+
 ## Case Metadata
 - **Environment:** Kali linux
 - **Case ID** SREN-INERT-CASE-01   

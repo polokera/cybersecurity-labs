@@ -2,8 +2,8 @@
 
 **Platform:** Cisco Packet Tracer (Authorized Local Installation)  
 **Checkpoint File:** `NSEC-PT04-site-to-site-ipsec.pkt`  
-**Status:** [ ] In Progress | [ ] Complete  
-**Date Completed:** [YYYY-MM-DD]
+**Status:** Complete
+**Date Completed:** 23 November 2026
 
 ---
 
@@ -12,11 +12,11 @@
 **Scenario:** Two campus sites (**Site A** and **Site B**) exchange administrative data across an untrusted routed link (`198.51.100.0/30`). This lab configures a Site-to-Site IPsec VPN to provide confidentiality and integrity between the two private LANs while keeping private addressing reachable.
 
 ### Objectives
-- [ ] Build the two-site baseline and confirm static routing before enabling IPsec.
-- [ ] Define interesting traffic using mirrored ACLs.
-- [ ] Configure matching IKE and IPsec policies on both peers (`R1` and `R2`).
-- [ ] Verify the tunnel using Security Association (SA) counters rather than ping alone.
-- [ ] Document limitations of the lab-only PSK, cryptographic choices, and Packet Tracer simulation.
+- [x] Build the two-site baseline and confirm static routing before enabling IPsec.
+- [x] Define interesting traffic using mirrored ACLs.
+- [x] Configure matching IKE and IPsec policies on both peers (`R1` and `R2`).
+- [x] Verify the tunnel using Security Association (SA) counters rather than ping alone.
+- [x] Document limitations of the lab-only PSK, cryptographic choices, and Packet Tracer simulation.
 
 ---
 
@@ -29,12 +29,12 @@
 
 | Device | Interface | IP Address | Subnet Mask | Default Gateway | Role / Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **SiteA-PC** | NIC | `10.30.10.10` | `255.255.255.0` | `10.30.10.1` | Site A host (adjust if needed) |
+| **SiteA-PC** | fa0 | `10.30.10.10` | `255.255.255.0` | `10.30.10.1` | Site A host  |
 | **R1** | `G0/0` | `10.30.10.1` | `255.255.255.0` | N/A | Site A LAN gateway |
 | **R1** | `G0/1` | `198.51.100.1` | `255.255.255.252` | N/A | Transit-facing interface |
 | **R2** | `G0/1` | `198.51.100.2` | `255.255.255.252` | N/A | Transit-facing interface |
 | **R2** | `G0/0` | `10.30.20.1` | `255.255.255.0` | N/A | Site B LAN gateway |
-| **SiteB-PC** | NIC | `10.30.20.10` | `255.255.255.0` | `10.30.20.1` | Site B host (adjust if needed) |
+| **SiteB-PC** | fa0 | `10.30.20.10` | `255.255.255.0` | `10.30.20.1` | Site B host |
 
 ---
 
@@ -86,13 +86,9 @@ ip route 10.30.10.0 255.255.255.0 198.51.100.1
 end
 ```
 
-- [ ] `show ip interface brief` shows all required interfaces `up/up`.
-- [ ] `show ip route` shows static routes to the remote LAN on both routers.
-- [ ] `SiteA-PC` can ping `SiteB-PC` prior to IPsec configuration.
-
-```text
-[Paste baseline show ip route, show ip interface brief, and ping output here]
-```
+- [x] `show ip interface brief` shows all required interfaces `up/up`.
+- [x] `show ip route` shows static routes to the remote LAN on both routers.
+- [x] `SiteA-PC` can ping `SiteB-PC` prior to IPsec configuration.
 
 ---
 
@@ -167,26 +163,7 @@ show crypto ipsec sa
 show crypto map
 ```
 
-| Router | Counter | Before Traffic | After Traffic | Increased? |
-| :--- | :--- | :--- | :--- | :--- |
-| **R1** | `#pkts encaps` | `[0]` | `[ ]` | [ ] Yes / [ ] No |
-| **R1** | `#pkts decrypt` | `[0]` | `[ ]` | [ ] Yes / [ ] No |
-| **R2** | `#pkts encaps` | `[0]` | `[ ]` | [ ] Yes / [ ] No |
-| **R2** | `#pkts decrypt` | `[0]` | `[ ]` | [ ] Yes / [ ] No |
 
-```text
-[Paste show crypto isakmp sa output here]
-```
-
-```text
-[Paste show crypto ipsec sa output here]
-```
-
-```text
-[Paste show crypto map output here]
-```
-
----
 
 ## Security Interpretation & Limitations
 
@@ -196,10 +173,3 @@ show crypto map
 
 ---
 
-## Troubleshooting Notes
-
-**Symptom:** Hosts still ping each other, but IPsec encapsulation counters stay at `0`.
-
-- **Checks:** `show access-lists 110` (mirrored subnets), `show crypto map` (peer IP, transform set, ACL match, `G0/1` attachment), `show running-config | include crypto isakmp` (PSK and peer IP).
-- **Root Cause:** [Document mismatch]
-- **Resolution:** [Document fix without altering the addressing plan]

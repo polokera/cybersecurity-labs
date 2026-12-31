@@ -1,5 +1,8 @@
 # SREN Lab 05 — Recover a Synthetic File and Protocol Format
 
+**Analyst:** CSS002923 Jabulani Polokera
+
+
 ## 1. Lab Information
 
 | Field | Details |

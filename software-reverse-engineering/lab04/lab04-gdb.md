@@ -1,6 +1,8 @@
 
 # SREN Lab 4 — Dynamic Analysis
 
+**Analyst:** CSS002923 Jabulani Polokera
+
 ## 1. Lab Overview
 
 **Objective:**  

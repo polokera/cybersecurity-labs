@@ -2,6 +2,7 @@
 
 - **Platform:** Cisco Packet Tracer (authorized local installation)
 - **Date Completed:** 2026-12-27
+- **Network Security Engineer:** CSS002923 JABULANI POLOKERA
 
 ## Scenario
 A small campus access network still accepts unencrypted remote administration. This lab establishes a defensible management baseline before other security controls are added.

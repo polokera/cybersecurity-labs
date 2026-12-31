@@ -1,6 +1,7 @@
 
 # Parcel Check - Software Reverse Engineering
 
+**Analyst:** CSS002923 Jabulani Polokera
 ## Overview
 
 This lab involved analysing a stripped x86-64 Linux executable

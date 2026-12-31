@@ -1,6 +1,7 @@
 # NSEC-PT06: Simulated Network-Security Incident Response
 
 ## Incident Metadata
+- **Network Security Engineer** `CSS002923` Jabulani Polokera
 - **Lab Code:** NSEC-PT06 (150 min · Cisco Packet Tracer)
 - **Date / Time:** 24 December 2026
 - **Initial (Unchanged) Topology Filename:** `NSEC-pt03-filtered-dmz.pkt`

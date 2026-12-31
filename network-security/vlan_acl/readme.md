@@ -2,6 +2,7 @@
 
 - **Platform:** Cisco Packet Tracer (authorized local installation)
 - **Date Completed:** 2026-12-27
+- **Network Security Engineer:** CSS002923 Jabulani Polokera
 
 ## Scenario
 A flat departmental LAN places student workstations and an administration server in one broadcast domain. This lab separates them into VLAN trust zones, enables router-on-a-stick inter-VLAN routing, and applies a least-privilege extended ACL to permit only HTTP from the student segment.

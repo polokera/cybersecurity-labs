@@ -1,5 +1,7 @@
 # SREN-LAB06 — Binary Audit & Hardening Report
 
+**Analyst:** CSS002923 Jabulani Polokera
+
 - **Date:** 29/12/2026
 - **Analyst / VM:** Kali x86-64 (isolated, no shared folders/clipboard)
 - **Scope:** Defensive root-cause & remediation only (no exploit/shellcode)
