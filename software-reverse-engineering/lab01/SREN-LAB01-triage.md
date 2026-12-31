@@ -35,11 +35,17 @@
 ### Command Log 
 
 ![xxd output](./evidence/xxd_output.png)
-** Output of xxd -l sample.bin ** 
+
+**Output of xxd -l sample.bin** 
+
 ![file output](./evidence/file_output.png)
-** Output of file sample.bin **
+
+**Output of file sample.bin**
+
 ![readelf output](./evidence/readelf_output.png)
-** output of readlelf -h sample.bin **
+
+**output of readlelf -h sample.bin**
+
 
 ---
 
@@ -52,9 +58,13 @@
 | Needed libraries | `objdump -p sample.bin \| grep NEEDED` |`NEEDED libc.so.6` |Single shared C library dependency |
 
 ![strings output](./evidence/strings_output.png)
-** output of strings -a -n sample.bin **
-![readelf and objdump output](./readlef_objdump_output.png)
-**  output of **
+
+**output of strings -a -n sample.bin**
+
+![readelf and objdump output](./evidence/readlef_objdump_output.png)
+
+**output of**
+
 ```bash
   readelf -s sample.bin | head -n 60 
   objdump -p sample.bin | grep NEEDED 
