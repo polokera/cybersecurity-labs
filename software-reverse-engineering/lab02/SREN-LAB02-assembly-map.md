@@ -10,7 +10,7 @@
 
 ## 2. Controlled Builds (`-O0` vs `-O2`)
 | Binary | Flags | Size (`size` output) | SHA-256 |
-| :--- | :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- | :--- |
 | `compare-O0` | `-Wall -Wextra -g -O0` |`0xb22` |`6c1b2dd247c3b3205938ba814ba920521c61d969f195f4f1c35ade7a7797680` |
 | `compare-O2` | `-Wall -Wextra -g -O2` |`0xa4a` |`9521723d288b9708ff2e1c6212a22263c67494f5154c9d7e07de85a3da944d6a` |
 
